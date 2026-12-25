@@ -7,7 +7,7 @@ ARG VERSION=0.0.0
 # Defaults to the public Atuin service; override to point at a self-hosted one.
 ARG ATUIN_SERVER="https://api.atuin.sh"
 # renovate: datasource=github-releases depName=atuinsh/atuin extractVersion=^v(?<version>.+)$
-ARG ATUIN_VERSION="18.24.1"
+ARG ATUIN_VERSION="18.29.0"
 # renovate: datasource=github-releases depName=just-containers/s6-overlay extractVersion=^v(?<version>.+)$
 ARG S6_OVERLAY_VERSION="3.2.3.2"
 ARG TARGETARCH
